@@ -9,7 +9,7 @@ Works on recorded videos and live cameras, fully offline: nothing is uploaded.
 
 - **Search by words or by photo**, then watch the clip.
 - **Find on all cameras**: click a person to see everyone who looks like them, on every camera.
-- **Measured, not guessed**: `eval.py` scores every change against 50 labelled items.
+- **Measured, not guessed**: `eval.py` scores every change against 50 hand-labelled items.
 - **A most-accurate setup that is free for commercial use** (all Apache-2.0 / MIT models), which on the test
   set finds all 50 items and ranks the right item first in photo search 67% of the time (default: 42%).
 
