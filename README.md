@@ -76,7 +76,12 @@ the full results, and why each model was chosen.
 
 ## Limitations
 
-- Results are from a 50-item test set; false detections and people search are not measured yet.
+- **Not enough open data to test on.** No real surveillance camera footage was available, so the models were
+  tested on public stock videos (mall and street scenes) with a 50-item labelled test set. False detections and
+  people search are not measured yet.
+- **No fine-tuning yet.** The models are used as published. Fine-tuning them on real CCTV footage would likely
+  improve accuracy, but it wasn't possible here: it needs a stronger GPU and real labelled footage, and neither
+  was available.
 - Search always returns the closest matches, even when the item isn't there: check the clip.
 - Some detections are not lost items (railings, shop displays), and people partly hidden in crowds are missed.
 - Find on all cameras matches by clothes and colours: similar clothes are not proof it is the same person.
