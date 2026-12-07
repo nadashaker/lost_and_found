@@ -1,4 +1,4 @@
-﻿# Lost & Found Search
+# Lost & Found Search
 
 Search CCTV footage for lost items and people by **description** ("purple shopping bag", "little girl in pink")
 or by **photo**. Each result shows the camera, the time, and a playable clip of the moment with the item boxed.
