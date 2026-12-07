@@ -5,6 +5,8 @@ or by **photo**. Each result shows the camera, the time, and a playable clip of 
 
 Works on recorded videos and live cameras, fully offline: nothing is uploaded.
 
+![Searching for "red shopping bag": the top matches from all cameras, each with its camera, time and clip](docs/screenshot.png)
+
 ## Highlights
 
 - **Search by words or by photo**, then watch the clip.
