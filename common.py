@@ -294,8 +294,7 @@ def _zscore(x, keep=None):
 
 
 # Default search settings; eval.py turns these on and off to measure each one
-# (ViT-L/14 + context crop + best view: MRR 0.28 -> 0.47 on eval/ground_truth.json; the category and
-# colour boosts no longer help with the bigger model, so they are off)
+# (the category and colour boosts no longer help with the bigger models, so they are off)
 DEFAULT_CONFIG = {"clip_key": "clip_plain", "use_category": False, "use_color": False, "image_models": ("clip", "dino"),
                   "prompt_ensemble": True, "view_agg": "max"}
 # People: the tight masked crop, averaged over sightings. The context crop of a person in a crowd is full of other

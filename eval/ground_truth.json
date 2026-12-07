@@ -3,7 +3,7 @@
       "Each target is one real item: the camera, a point on the item (pixels in the original video), and the time",
       "window when it is visible there. An indexed item counts as a match if one of its sightings in that window",
       "contains the point. 'text' is how an owner might describe it. 'photo' (optional) is where to cut a query photo.",
-      "LostAndFoundData/videos items were labelled by hand from zoomed frames; most are carried bags in moving footage,",
+      "Items were labelled manually from zoomed frames; most are carried bags in moving footage,",
       "so they are labelled at one moment (the evaluation then allows a margin proportional to the box size).",
       "2026-11-11: 28 targets added (50 total), 11 with photo queries. Items were picked from the footage itself, not from what the system indexed, so detection coverage stays unbiased. Jackets and a hat are included on purpose: common lost items the detectors have no class for."
   ],

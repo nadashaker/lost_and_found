@@ -9,7 +9,7 @@ Works on recorded videos and live cameras, fully offline: nothing is uploaded.
 
 - **Search by words or by photo**, then watch the clip.
 - **Find on all cameras**: click a person to see everyone who looks like them, on every camera.
-- **Measured, not guessed**: `eval.py` scores every change against 50 hand-labelled items.
+- **Measured, not guessed**: `eval.py` scores every change against 50 labelled items.
 - **A most-accurate setup that is free for commercial use** (all Apache-2.0 / MIT models), which on the test
   set finds all 50 items and ranks the right item first in photo search 67% of the time (default: 42%).
 
@@ -72,11 +72,12 @@ the full results, and why each model was chosen.
 | `common.py` | Settings, models, and search |
 | `store.py` | The index database |
 | `eval.py` | Measures accuracy against the labelled items |
+| `download_samples.py` | Downloads the extra sample videos |
 
 ## Limitations
 
 - **Not enough open data to test on.** No real surveillance camera footage was available, so the models were
-  tested on public stock videos (mall and street scenes) .
+  tested on public stock videos (mall and street scenes).
 - **No fine-tuning yet.** The models are used as published. Fine-tuning them on real CCTV footage would likely
   improve accuracy, but it wasn't possible here: it needs a stronger GPU and real labelled footage, and neither
   was available.

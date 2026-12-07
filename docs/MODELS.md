@@ -27,8 +27,7 @@
 | Licenses | YOLO: AGPL-3.0 | all Apache-2.0 / MIT |
 
 MRR (mean reciprocal rank) averages 1 / rank of the right item: 1.0 means always first. These numbers come from a
-50-item test set. The accurate setup was measured before the last two speed changes (below); run `eval.py` on your
-own index to confirm.
+50-item test set; `eval.py` measures them on your own index.
 
 To use the most accurate setup, set these before indexing **and** before starting the app (the app must use the
 search models the index was built with):
