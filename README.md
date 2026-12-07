@@ -1,4 +1,4 @@
-# Lost & Found Search
+﻿# Lost & Found Search
 
 Search CCTV footage for lost items and people by **description** ("purple shopping bag", "little girl in pink")
 or by **photo**. Each result shows the camera, the time, and a playable clip of the moment with the item boxed.
@@ -7,7 +7,7 @@ Works on recorded videos and live cameras, fully offline: nothing is uploaded.
 
 **Searching for an item:** "yellow shopping bag"
 
-![Searching for "yellow shopping bag": the top matches from all cameras, each with its camera, time and clip](docs/screenshot.png)
+![Searching for "yellow shopping bag": the top matches from all cameras, each with its camera, time and clip](docs/screenshot_items.png)
 
 **Searching for a person:** "person in a red jacket"
 
@@ -25,11 +25,11 @@ Works on recorded videos and live cameras, fully offline: nothing is uploaded.
 
 ```
 video frames
-  → find:      detectors draw boxes around people and items
-  → group:     repeat sightings of the same item become one entry
-  → describe:  each item's best views become vectors (numbers that capture its look)
-  → index:     items, vectors, camera, time and thumbnail saved in a database
-  → search:    your words or photo become a vector; the closest items come back
+  â†’ find:      detectors draw boxes around people and items
+  â†’ group:     repeat sightings of the same item become one entry
+  â†’ describe:  each item's best views become vectors (numbers that capture its look)
+  â†’ index:     items, vectors, camera, time and thumbnail saved in a database
+  â†’ search:    your words or photo become a vector; the closest items come back
 ```
 
 Which model does each step, and why: [docs/MODELS.md](docs/MODELS.md).
