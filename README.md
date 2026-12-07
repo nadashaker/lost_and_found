@@ -9,7 +9,6 @@ Works on recorded videos and live cameras, fully offline: nothing is uploaded.
 
 - **Search by words or by photo**, then watch the clip.
 - **Find on all cameras**: click a person to see everyone who looks like them, on every camera.
-- **Each item is stored once**, not once per frame, with its best views.
 - **Measured, not guessed**: `eval.py` scores every change against 50 hand-labelled items.
 - **A most-accurate setup that is free for commercial use** (all Apache-2.0 / MIT models), which on the test
   set finds all 50 items and ranks the right item first in photo search 67% of the time (default: 42%).
@@ -29,7 +28,7 @@ Which model does each step, and why: [docs/MODELS.md](docs/MODELS.md).
 
 ## Quick start
 
-Needs Python 3.10+ and, for usable speed, an NVIDIA GPU (it runs on CPU, slowly).
+Needs Python 3.10+ and, for usable speed, an NVIDIA GPU (it runs on CPU but slowly).
 
 ```bash
 git clone https://github.com/nadashaker/lost_and_found.git
