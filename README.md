@@ -5,7 +5,13 @@ or by **photo**. Each result shows the camera, the time, and a playable clip of 
 
 Works on recorded videos and live cameras, fully offline: nothing is uploaded.
 
-![Searching for "red shopping bag": the top matches from all cameras, each with its camera, time and clip](docs/screenshot.png)
+**Searching for an item:** "yellow shopping bag"
+
+![Searching for "yellow shopping bag": the top matches from all cameras, each with its camera, time and clip](docs/screenshot.png)
+
+**Searching for a person:** "person in a red jacket"
+
+![Searching for "person in a red jacket": the top matching people, each with Find on all cameras](docs/screenshot_people.png)
 
 ## Highlights
 
