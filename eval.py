@@ -11,7 +11,7 @@ import cv2
 import numpy as np
 from PIL import Image, ImageEnhance
 
-from common import HERE, INDEX_DIR, score_items
+from common import HERE, INDEX_DIR, PERSON, score_items
 from store import load_index
 
 GT_FILE = os.path.join(HERE, "eval", "ground_truth.json")
@@ -129,14 +129,16 @@ def main():
               f"Gallery: **{len(items)} indexed items** from {len(video_of_camera)} cameras. "
               f"Targets: {len(targets)} hand-labelled items.\n"]
 
-    # 1. Detection coverage: is the item in the index at all? (an upper bound for any search)
+    # 1. Detection coverage: was the item itself detected? Only item entries count: a person box that happens to
+    # contain a carried bag doesn't. (An upper bound for any item search.)
+    objects = [it for it in items if it["category"] != PERSON]
     rows = []
     for label, sources in DETECTOR_SETS:
-        hit = [any(matches(it, t, sources) for it in items) for t in targets.values()]
+        hit = [any(matches(it, t, sources) for it in objects) for t in targets.values()]
         rows.append([label, f"{sum(hit)}/{len(hit)}"])
-    report.append(table("Detection coverage (target appears in the index)", ["Detectors", "Targets indexed"], rows))
-    missing = [t["name"] for t in targets.values() if not correct_mask(t, include_same=False).any()]
-    report.append(f"Not indexed: {', '.join(missing) or 'none'}\n")
+    report.append(table("Detection coverage (the item itself was detected)", ["Detectors", "Targets detected"], rows))
+    missing = [t["name"] for t in targets.values() if not any(matches(it, t) for it in objects)]
+    report.append(f"Not detected: {', '.join(missing) or 'none'}\n")
 
     # 2. Text search
     text_ranks = {}

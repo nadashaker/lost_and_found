@@ -21,7 +21,7 @@
 | Find things by name (wallet, shopping bag, stroller…) | YOLO-World | OWLv2-large |
 | Text search | CLIP ViT-L/14 | SigLIP 2 (so400m) |
 | Photo search | DINOv2-small + CLIP | DINOv2-large + SigLIP 2 |
-| Items found (of 50 labelled) | 45 | **50** |
+| Items detected (of 50 labelled) | 38 | **47** |
 | Photo search: right item 1st / in top 10 / MRR | 42% / 67% / 0.55 | **67% / 83% / 0.70** |
 | Best for | trying it quickly on a laptop | production, on a bigger GPU |
 | Licenses | YOLO: AGPL-3.0 | all Apache-2.0 / MIT |
@@ -47,8 +47,9 @@ GPU with 24 GB or more.
 1. **License.** YOLOv8 and YOLO-World are AGPL-3.0: a closed commercial product built on them must publish its
    source or buy an Ultralytics license. D-FINE, OWLv2, SigLIP 2 and DINOv2 are Apache-2.0 (CLIP is MIT), so the
    accurate setup can be used commercially, offline, for free.
-2. **Detection was the first bottleneck.** An item the detectors miss can never be found by any search. YOLOv8n
-   found 43 of the 50 labelled items on its own; D-FINE-L found 48, and D-FINE-X at 1280 px found all 50.
+2. **Detection was the first bottleneck.** An item the detectors miss can never be found by any search. On its own,
+   YOLOv8n detected 16 of the 50 labelled items; D-FINE-L detected 45, and D-FINE-X at 1280 px 47 (counting only
+   the item itself, not the person carrying it).
 3. **Then text search was the bottleneck.** With every item detected, a better detector no longer improved text
    search: the limit was CLIP on small, blurry CCTV crops. SigLIP 2 ranked the right items higher than CLIP on the
    same detections.

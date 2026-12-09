@@ -19,7 +19,7 @@ Works on recorded videos and live cameras, fully offline: nothing is uploaded.
 - **Find on all cameras**: click a person to see everyone who looks like them, on every camera.
 - **Measured, not guessed**: `eval.py` scores every change against 50 hand-labelled items.
 - **A most-accurate setup that is free for commercial use** (all Apache-2.0 / MIT models), which on the test
-  set finds all 50 items and ranks the right item first in photo search 67% of the time (default: 42%).
+  set detects 47 of the 50 items (default: 38) and ranks the right item first in photo search 67% of the time (default: 42%).
 
 ## How it works
 
@@ -60,7 +60,7 @@ the app. See [docs/CONFIGURATION.md](docs/CONFIGURATION.md).
 
 | | Fast (default) | Most accurate |
 |---|---|---|
-| Items found (of 50) | 45 | **50** |
+| Items detected (of 50) | 38 | **47** |
 | Photo search, right item first | 42% | **67%** |
 | Photo search, right item in top 10 | 67% | **83%** |
 | Best for | trying it quickly on a laptop | production, on a bigger GPU |
