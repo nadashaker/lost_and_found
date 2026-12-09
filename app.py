@@ -63,10 +63,13 @@ def same_file(a, b):
 
 def hidden_cameras(items):
     """Videos that a demo camera in cameras.json plays on a loop were usually also indexed on their own
-    (index_videos.py); hide those copies, so each item shows up once (from the demo camera)."""
+    (index_videos.py); hide those copies, so each item shows up once (from the demo camera). Only when that
+    demo camera has items in this index: otherwise the video would disappear from the app altogether."""
     try:
         with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "cameras.json")) as f:
-            sources = [resolve_source(c["source"]) for c in json.load(f)]
+            cameras = json.load(f)
+        indexed = {it["camera"] for it in items}
+        sources = [resolve_source(c["source"]) for c in cameras if c["name"] in indexed]
     except (OSError, ValueError, KeyError, TypeError):
         return set()
     files = [src for src in sources if isinstance(src, str) and os.path.isfile(src)]
